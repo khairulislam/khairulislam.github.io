@@ -12,6 +12,7 @@ author_profile: false
   <div class="hp-pub-label">Paper Awards</div>
   <ul class="hp-news-list">
     <li class="hp-news-item"><span class="hp-news-date">Sep 2024</span><span class="hp-news-text"><strong>First Place</strong> (graduate cohort) in the <a href="https://covidinfocommons.datascience.columbia.edu/content/2024-cic-student-paper-challenge">2024 COVID Information Commons Student Paper Challenge</a>, Columbia University, for <a href="/publication/2024-03-27">"Interpreting Time Series Transformer Models and Sensitivity Analysis of Population Age Groups to COVID-19 Infections"</a>.</span></li>
+    <li class="hp-news-item"><span class="hp-news-date">Feb 2024</span><span class="hp-news-text">Travel Grant and Full Registration, <a href="https://aaai.org/aaai-conference/dc-24-program/">AAAI Doctoral Consortium</a>.</span></li>
     <li class="hp-news-item"><span class="hp-news-date">Jul 2023</span><span class="hp-news-text"><strong>Third Place</strong> in the <a href="https://conferences.computer.org/icdh/2023/student_awards.html">NSF Student Research Competition</a>, IEEE International Conference on Digital Health (ICDH 2023), for <a href="/publication/2023-07-08">"Interpreting County-Level COVID-19 Infections using Transformer and Deep Learning Time Series Models"</a>.</span></li>
   </ul>
 </div>

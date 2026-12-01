@@ -16,7 +16,7 @@ redirect_from:
 <div class="hp-bio" markdown="1">
 I design Generative AI and Foundation models for scientific data, to run efficiently at high resolutions and to unify across representations. I am a sixth-year Computer Science Ph.D. candidate at the [University of Virginia](https://engineering.virginia.edu/department/computer-science), advised by [Professor Judy Fox](https://judyfox.online/) and co-advised by [Professor Geoffrey Fox](https://engineering.virginia.edu/faculty/geoffrey-c-fox).
 
-My research spans **Generative AI** ([Cosmo3DFlow](https://dl.acm.org/doi/10.1145/3770855.3818994), KDD 2026, wavelet flow matching for efficient 3D reconstruction, creates $128^3$ in seconds vs minute in Diffusion, scales to $1024^3$), **Unified Foundation Model** ([OmniSpectra](https://arxiv.org/pdf/2601.15351), unifies representation across millions of spectra with different lengths and resolutions), **Explainable AI** ([WinTSR](https://arxiv.org/pdf/2412.04532), AAAI 2025 AI4TS workshop, interpreting temporal patterns over context windows), **Scalable AI** ([AI Inference](https://journals.sagepub.com/doi/full/10.1177/10943420251399942), IJHPCA 2025, serverless computing for ViT inference on AWS Cloud container). My xAI work on time series have been awarded **First Place** in the [2024 CIC Student Paper Challenge](https://covidinfocommons.datascience.columbia.edu/content/2024-cic-student-paper-challenge) for [Interpreting time series sensitivity](https://arxiv.org/html/2401.15119v1), **Third Place** at the [NSF Student Research Competition, ICDH 2023](https://conferences.computer.org/icdh/2023/student_awards.html) for interpreting [Spatio-temporal attention patterns](https://ieeexplore.ieee.org/abstract/document/10224685).
+My research spans **Generative AI** ([Cosmo3DFlow](https://dl.acm.org/doi/10.1145/3770855.3818994), KDD 2026, wavelet flow matching for efficient 3D reconstruction, creates $128^3$ in seconds vs minute in Diffusion, scales to $1024^3$), **Unified Foundation Model** ([OmniSpectra](https://arxiv.org/pdf/2601.15351), AAAI 2027, unifies representation across millions of spectra with different lengths and resolutions), **Explainable AI** ([WinTSR](https://arxiv.org/pdf/2412.04532), AAAI 2025 AI4TS workshop, interpreting temporal patterns over context windows), **Scalable AI** ([AI Inference](https://journals.sagepub.com/doi/full/10.1177/10943420251399942), IJHPCA 2026, serverless computing for ViT inference on AWS Cloud container). My xAI work on time series have been awarded **First Place** in the [2024 CIC Student Paper Challenge](https://covidinfocommons.datascience.columbia.edu/content/2024-cic-student-paper-challenge) for [Interpreting time series sensitivity](https://arxiv.org/html/2401.15119v1), **Third Place** at the [NSF Student Research Competition, ICDH 2023](https://conferences.computer.org/icdh/2023/student_awards.html) for interpreting [Spatio-temporal attention patterns](https://ieeexplore.ieee.org/abstract/document/10224685).
 
 I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bronze** medals there (currently ranked **3,225 worldwide, top 1.5%**). I release my research code as open-source PyTorch libraries, including [tslens](https://github.com/khairulislam/tslens) for time series interpretability and the AstroSpec / AstroGen / AstroLens libraries for astronomy (see [Software](/software/)). Before UVA, I spent two years as an iOS software developer at [Samsung Research, Bangladesh](https://research.samsung.com/srbd) (2018–2020), after a B.Sc. from [Bangladesh University of Engineering and Technology](https://cse.buet.ac.bd/). I assisted in teaching for several courses at UVA (see [Teaching](/teaching/)). In my spare time I enjoy Chess and Table Tennis. **I am on the job market and available from Spring 2027.** If you would like to talk research or explore working together, [reach out](mailto:{{ site.author.email }}).
 </div>
@@ -40,6 +40,7 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
 <h2 class="hp-heading">News</h2>
 
 <ul class="hp-news-list" id="hp-news-list">
+  <li class="hp-news-item"><span class="hp-news-date">Dec 2026</span><span class="hp-news-text"><a href="https://arxiv.org/pdf/2601.15351">OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning</a> accepted at the <strong>AAAI 2027</strong> Main Conference (13.2% acceptance rate).</span></li>
   <li class="hp-news-item"><span class="hp-news-date">Aug 2026</span><span class="hp-news-text">Released <a href="https://github.com/khairulislam/tslens">tslens</a> on PyPI: a PyTorch library unifying 14 attribution methods across 30+ time series architectures.</span></li>
   <li class="hp-news-item"><span class="hp-news-date">Jul 2026</span><span class="hp-news-text">Passed my Ph.D. Proposal exam. Title: <em>"Generative and Foundation Models for Scientific Data"</em>.</span></li>
   <li class="hp-news-item"><span class="hp-news-date">Jun 2026</span><span class="hp-news-text"><strong>Bronze Medal</strong> (top 10%, 279th of 3677 teams) in the <a href="https://www.kaggle.com/competitions/hull-tactical-market-prediction">Hull Tactical Market Prediction</a> Kaggle competition.</span></li>
@@ -88,7 +89,7 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
   <div class="hp-pub-item">
     <div class="hp-pub-title">OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning</div>
     <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, et al.</div>
-    <div class="hp-pub-venue">Preprint, 2026</div>
+    <div class="hp-pub-venue">AAAI 2027</div>
     <div class="hp-pub-desc">A single foundation model for spectra across instruments, handling variable-length inputs at native resolution without resampling.</div>
     <div class="hp-pub-links">
       <a href="https://arxiv.org/pdf/2601.15351">Paper</a>
@@ -98,7 +99,7 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
   <div class="hp-pub-item">
     <div class="hp-pub-title">Scalable Cosmic AI Inference using Cloud Serverless Computing</div>
     <div class="hp-pub-authors">Mills Staylor, Amirreza Dolatpour Fathkouhi, <strong>Md Khairul Islam</strong>, et al.</div>
-    <div class="hp-pub-venue">IJHPCA 2025</div>
+    <div class="hp-pub-venue">IJHPCA 2026</div>
     <div class="hp-pub-desc">A cloud framework combining pretrained models with serverless infrastructure to run deep-learning astronomical inference without dedicated HPC access.</div>
     <div class="hp-pub-links">
       <a href="https://journals.sagepub.com/doi/full/10.1177/10943420251399942">Paper</a>
@@ -123,7 +124,7 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
 
   <div class="hp-pub-item">
     <div class="hp-pub-title">Interpreting Time Series Transformer Models and Sensitivity Analysis of Population Age Groups to COVID-19 Infections</div>
-    <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, Judy Fox</div>
+    <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, et al.</div>
     <div class="hp-pub-venue">AAAI 2024 Workshop (AI4TS)</div>
     <div class="hp-pub-award">First Place, 2024 COVID Information Commons Student Paper Challenge (graduate cohort)</div>
     <div class="hp-pub-desc">Benchmarks eight interpretation methods across six transformer models using 3.5M COVID-19 case records to identify which age groups drove transmission.</div>

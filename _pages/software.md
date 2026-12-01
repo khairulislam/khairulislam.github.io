@@ -96,7 +96,7 @@ The work behind them is as much systems as modeling: distributed data-parallel t
 
   <div class="hp-pub-item">
     <div class="hp-pub-title">AI for Astronomy</div>
-    <div class="hp-pub-venue">IJHPCA 2025</div>
+    <div class="hp-pub-venue">IJHPCA 2026</div>
     <div class="hp-pub-desc">Cloud framework for data-parallel astronomical model inference on AWS serverless infrastructure.</div>
     <div class="hp-pub-links">
       <a href="https://github.com/UVA-MLSys/AI-for-Astronomy">Code</a>

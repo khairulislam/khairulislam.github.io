@@ -11,15 +11,15 @@ redirect_from:
 ## Education
 
 * Ph.D. in Computer Science, [University of Virginia](https://engineering.virginia.edu/department/computer-science), (2021 – Present)
-* M.E. in Computer Science, [University of Virginia](https://engineering.virginia.edu/department/computer-science), 2024
+* M.Sc. in Computer Science, [University of Virginia](https://engineering.virginia.edu/department/computer-science), 2024
 * B.Sc. in Computer Science and Engineering, [Bangladesh University of Engineering and Technology](https://cse.buet.ac.bd/), 2018
 
 ## Work Experience
 
 * Spring 2021 – Present: Graduate Research Assistant
   * Computer Science, University of Virginia
-  * Duties: Time series deep learning and interpretation
-  * Supervisor: Professor Judy Fox
+  * Research: foundation models and generative AI for scientific data, explainable AI
+  * Co-advisors: Professor Judy Fox and Professor Geoffrey C. Fox
 
 * Dec 2018 – Dec 2020: Software Developer
   * Samsung Research, Dhaka, Bangladesh
@@ -39,7 +39,7 @@ redirect_from:
 * **Cloud and data**: AWS (SageMaker, S3, Lambda), large-scale data pipelines, experiment tracking and reproducible training workflows
 * **Programming languages**: Python, C++, SQL, Swift, JavaScript, Bash
 * **Software engineering**: Git, GitHub Actions CI/CD, Django, PostgreSQL, REST APIs, agile development, open-source library development ([tslens](https://github.com/khairulislam/tslens) on PyPI)
-* **Communication**: 7+ peer-reviewed publications, conference talks, teaching assistant for seven graduate and undergraduate courses
+* **Communication**: first-author papers at KDD 2026 and AAAI 2027, conference talks, teaching assistant for five graduate and undergraduate courses
 
 ## Publications
 
