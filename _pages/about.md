@@ -76,6 +76,16 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
   <div class="hp-pub-label">Generative &amp; Foundation Models for Science</div>
 
   <div class="hp-pub-item">
+    <div class="hp-pub-title">OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning</div>
+    <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, et al.</div>
+    <div class="hp-pub-venue">AAAI 2027</div>
+    <div class="hp-pub-desc">A single foundation model for spectra across instruments, handling variable-length inputs at native resolution without resampling.</div>
+    <div class="hp-pub-links">
+      <a href="https://arxiv.org/pdf/2601.15351">Paper</a>
+    </div>
+  </div>
+
+  <div class="hp-pub-item">
     <div class="hp-pub-title">Cosmo3DFlow: Wavelet Flow Matching for Spatial-to-Spectral Compression in Reconstructing the Early Universe</div>
     <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, Zeyu Xia, Ryan Goudjil, Jialu Wang, Arya Farahi, Judy Fox</div>
     <div class="hp-pub-venue">KDD 2026</div>
@@ -83,16 +93,6 @@ I often participate in Kaggle ML competitions and have **2 Silver** and **2 Bron
     <div class="hp-pub-links">
       <a href="https://dl.acm.org/doi/10.1145/3770855.3818994">Paper</a>
       <a href="https://github.com/UVA-MLSys/Cosmo3DFlow">Code</a>
-    </div>
-  </div>
-
-  <div class="hp-pub-item">
-    <div class="hp-pub-title">OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning</div>
-    <div class="hp-pub-authors"><strong>Md Khairul Islam</strong>, et al.</div>
-    <div class="hp-pub-venue">AAAI 2027</div>
-    <div class="hp-pub-desc">A single foundation model for spectra across instruments, handling variable-length inputs at native resolution without resampling.</div>
-    <div class="hp-pub-links">
-      <a href="https://arxiv.org/pdf/2601.15351">Paper</a>
     </div>
   </div>
 
